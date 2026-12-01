@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Abhijit%20Kad&fontSize=56&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Full%20Stack%20Developer%20%C2%B7%20Security%20Enthusiast%20%C2%B7%20Hardware%20Tinkerer&descSize=17&descAlignY=58" alt="Abhijit Kad banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Abhijit%20Kad&fontSize=56&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Full%20Stack%20Developer%20%C2%B7%20Software%20Developer%20%C2%B7%20Hardware%20Tinkerer&descSize=17&descAlignY=58" alt="Abhijit Kad banner" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&height=40&lines=%24+whoami+%E2%86%92+Abhijit+Kad;Python+%C2%B7+TypeScript+%C2%B7+Dart+%C2%B7+Java+%C2%B7+C%2B%2B;I+build+software+%E2%80%A6+and+hardware+%F0%9F%94%A7;Backend+%C2%B7+Cloud+%C2%B7+AI%2FML+%C2%B7+Security;Open+to+opportunities+%F0%9F%9A%80)](https://github.com/CodeSageAbhijit)
 
